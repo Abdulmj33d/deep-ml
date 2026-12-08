@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:14:14.140Z",
+  "generated_at": "2026-12-08T08:40:10.151Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -221,6 +221,19 @@
       "last_pushed_at": "2026-12-01T08:14:15.513Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:215": {
+      "kind": "problem",
+      "id": "215",
+      "title": "Partial Derivatives of Multivariable Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/215",
+      "path": "problems/0215-partial-derivatives-of-multivariable-functions",
+      "first_solved_at": "2026-12-08T08:40:11.402Z",
+      "last_pushed_at": "2026-12-08T08:40:11.402Z",
+      "language": "python",
+      "lines": 58
     }
   }
 }
